@@ -4,7 +4,7 @@ Windows 多平台游戏扫码工具，基于 [DSVVA/MHY_Scanner](https://github.
 
 当前发行版本：**v2.0.3**。[下载 Windows x64 ZIP](https://github.com/loqwe/ErYouScanner/releases/download/v2.0.3/ErYouScanner_v2.0.3_win64.zip) · [本版更新说明](https://github.com/loqwe/ErYouScanner/releases/tag/v2.0.3) · [历史版本](https://github.com/loqwe/ErYouScanner/releases)
 
-遇到问题请通过 [GitHub Issues](https://github.com/loqwe/ErYouScanner/issues) 反馈。
+遇到问题请通过 [GitHub Issues](https://github.com/loqwe/ErYouScanner/issues) 反馈。或通过qq群:339862751 反馈给作者
 
 ## 功能
 
